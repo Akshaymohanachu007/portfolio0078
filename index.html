@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+  
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- header with navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center text-center text-white">
+        <div class="container">
+            <h1 class="fw-bold">Hi, I'm a Web Developer</h1>
+            <p class="lead">I build awesome responsive websites.</p>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- about Section -->
+    <section id="about" class=" py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+            
+                <div class="col-md-6">
+                    <h2 class="fw-bold">About Me</h2>
+                    <p>
+                        Hello! I'm Akshay, a passionate developer who loves building creative web applications and
+                        exploring artificial intelligence.I enjoy solving problems, learning new technologies, and
+                        improving myself every day.
+                    </p>
+                </div>
+
+                <!-- Image -->
+                <div class="col-md-6 text-center">
+                    <img src="images/profile.jpg" alt="Profile" class="img-fluid rounded shadow">
+                </div>
+            </div>
+            <!-- Cards -->
+            <div class="row g-5 mt-5 ">
+
+                <!-- Card 1 -->
+                <div class="col-sm-12 col-md-4">
+                    <div class="card shadow h-100 hover-card">
+                        <img src="images/skill.jpg" class="card-img-top" alt="Web Development">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-semibold fs-4 text-primary">Skills</h5>
+                            <p class="card-text text-muted lh-base">Skilled in HTML5, CSS3, and JavaScript for creating
+                                responsive and
+                                dynamic web apps. Experienced with React for front-end development and Node.js for
+                                building scalable backends, enabling seamless full-stack solutions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-sm-12 col-md-4">
+                    <div class="card shadow h-100 hover-card">
+                        <img src="images/Interests.jpg" class="card-img-top" alt="UI UX Design">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-semibold fs-4 text-primary">Interests</h5>
+                            <p class="card-text text-muted lh-base">I am deeply passionate about Artificial
+                                Intelligence, Product Design,
+                                and Embedded Systems. I enjoy exploring how intelligent technologies can be integrated
+                                into innovative products to solve real-world problems efficiently and creatively.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-sm-12 col-md-4">
+                    <div class="card shadow h-100 hover-card">
+                        <img src="https://media.istockphoto.com/id/495700524/photo/concept-for-student-graduation-day.jpg?s=612x612&w=0&k=20&c=auvS1Trtay2SYhONqD-8KJLWLS1iiDt9P4e0qUJYRkU="
+                            class="card-img-top" alt="Performance">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-semibold fs-4 text-primary">Education</h5>
+                            <p class="card-text">I pursued my education in Computer Science and Engineering, where I
+                                developed a strong foundation in programming, algorithms, and system design. My
+                                coursework and projects allowed me to explore a lot.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">My Projects</h2>
+
+
+
+            <div class="container my-5">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-center">
+                        <p class="lead">
+                            Here are some of the projects I’ve worked on — each created with a focus on creativity,
+                            functionality,
+                            and solving real-world problems through technology. These projects reflect my growth as a
+                            developer and
+                            my passion for building meaningful digital solutions. Click on any project image to explore
+                            the details
+                            and technologies used.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row g-4">
+                <!-- Project Card 1 -->
+                <div class="col-md-4">
+                    <div class="card shadow product-card-img-top h-100">
+                        <a href="https://akshaymohanachu007.github.io/ShoppingCart/">
+                            <img src="images/project.jpg" class="card-img-top" alt="Project 1">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Shopping Cart</h5>
+                            <p class="card-text">Welcome to my Shopping Cart project! This web application allows users
+                                to browse products, add items to their cart, and conveniently manage their purchases in
+                                real time.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="col-md-4">
+                    <div class="card shadow product-card-img-top h-100">
+                        <a href="https://akshaymohanachu007.github.io/Explore-india/">
+                            <img src="images/project2.jpg" class="card-img-top" alt="Project 2">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Explore India</h5>
+                            <p class="card-text">Travel India is a vibrant web project showcasing the beauty, culture,
+                                and diversity of India’s top travel destinations. It allows users to explore iconic
+                                places, discover unique experiences, and feel inspired to travel across the country.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="col-md-4">
+                    <div class="card shadow product-card-img-top h-100">
+                        <a href="https://akshaymohanachu007.github.io/Todo-List/">
+                            <img src="images/project3.jpg" class="card-img-top" alt="Project 3">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Todo-List</h5>
+                            <p class="card-text">This To-Do List app helps users stay organized by adding, managing, and
+                                tracking daily tasks with ease. Designed for simplicity and productivity, it offers a
+                                clean interface to keep your important tasks always within reach.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">Contact Me</h2>
+
+            <form class="mx-auto" style="max-width: 600px;">
+                <div class="mb-3">
+                    <label class="form-label" for="name">Your Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name" id="name" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label " for="email" >Your Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" id="email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"for="message">Message</label>
+                    <textarea class="form-control " rows="4" placeholder="Type your message" id="message" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">Submit</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+
+    <footer class="text-white py-3" style="background-color: #0c1624;">
+        <div class="container text-center">
+            <p class="mb-1 small">© 2025 MyPortfolio — Designed by Akshay</p>
+        </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
